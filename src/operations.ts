@@ -9,6 +9,7 @@ import { injectListUngradedButton } from "./reports/ungraded_report";
 import { injectRecentlyEnrolled } from "./reports/recently_enrolled";
 import { injectSearchButton } from "./utilities/search_menu";
 import { injectBulkAssignmentDatesButton } from "./utilities/bulk_dates_csv";
+import { loadDiscussionWidget } from "./utilities/discussion_widget";
 
 const OPERATIONS: ReadonlyArray<Operation<any>> = [
     operation({
@@ -98,6 +99,18 @@ const OPERATIONS: ReadonlyArray<Operation<any>> = [
             injectBulkAssignmentDatesButton(e.moreSettingsDropdown);
         },
         deferUntil: DOMCONTENTLOADED
+    }),
+
+    operation({
+        description: "provide a discussion widget",
+        condition: () => hasLeftNavigation,
+        dependencies: {
+            rightSide: "#right-side-wrapper"
+        },
+        action: () => {
+            loadDiscussionWidget();
+        },
+        deferUntil: DOMCONTENTLOADED,
     })
 ];
 

@@ -171,3 +171,8 @@ Here's an example of what my header looks like, note the `@require` line:
 * 0.2.1: Fix spread grade to allow spreading grades different than the rubric
 * 0.3.0: Add feature for listing ungraded submissions
 * 0.4.0: New feature for listing recently enrolled users on course page. Also super rough prototype of search command.
+
+
+# Discussion Widget (wip)
+
+Plans to have an easily visible and informative widget visible on the right side that lists a discussion's topic, its due date, and how many responses the user has inputed to solve the problem of forgetting such assignments.

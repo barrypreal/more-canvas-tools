@@ -184,3 +184,14 @@ export interface RubricCriterion {
     long_description: string;
     points: number;
 }
+
+export interface Discussion {
+    author: User;
+    author_id: number;
+    author_name: string;
+    avatar_path: string;
+    comment: string;
+    created_at: string;
+    edited_at: string|null;
+    id: number;
+}
